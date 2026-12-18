@@ -1,0 +1,16 @@
+{"format": "9:16", "fps": 30,
+ "clips": [
+  {"src": "media/canyon.jpg", "dur": 2.6, "kenburns": true},
+  {"src": "media/gorge_night.mp4", "in": 0.0, "out": 2.0, "audio": "duck", "transition": {"type": "fade", "dur": 0.3}},
+  {"src": "media/gorge_night.mp4", "in": 4.1, "out": 8.1, "audio": "duck", "transition": {"type": "fade", "dur": 0.3}},
+  {"src": "media/village_walk.mp4", "in": 2.0, "out": 5.4, "audio": "duck", "transition": {"type": "fade", "dur": 0.3}},
+  {"src": "media/village_walk.mp4", "in": 12.3, "out": 14.7, "audio": "duck", "transition": {"type": "fade", "dur": 0.3}},
+  {"src": "media/village_walk.mp4", "in": 15.4, "out": 17.2, "audio": "duck", "transition": {"type": "fade", "dur": 0.3}},
+  {"src": "media/shiva.jpg", "dur": 3.0, "kenburns": true, "transition": {"type": "fade", "dur": 0.3}},
+  {"src": "media/village_walk.mp4", "in": 22.6, "out": 25.4, "audio": "duck", "transition": {"type": "fade", "dur": 0.3}},
+  {"src": "media/coco_beach.jpg", "dur": 2.9, "kenburns": true, "transition": {"type": "fade", "dur": 0.3}},
+  {"src": "media/mirror.jpg", "dur": 2.4, "kenburns": true, "transition": {"type": "fade", "dur": 0.3}},
+  {"src": "media/village_walk.mp4", "in": 17.3, "out": 18.7, "audio": "duck", "transition": {"type": "fade", "dur": 0.3}},
+  {"src": "media/group_night.jpg", "dur": 4.6, "kenburns": true, "transition": {"type": "fade", "dur": 0.3}}
+ ],
+ "music": {"src": "media/bed.wav", "volume": 0.55, "duck": false, "fadeOut": 1.8, "start": 0}}

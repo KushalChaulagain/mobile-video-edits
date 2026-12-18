@@ -1,0 +1,607 @@
+{
+ "version": 1,
+ "style": "glass-ribbon",
+ "workDir": ".",
+ "output": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 30.0,
+  "background": "#0D0518"
+ },
+ "source": "cut.mp4",
+ "matte": null,
+ "speaker": {
+  "mode": "full",
+  "focusX": 0.5,
+  "focusY": 0.5,
+  "backdrop": "video",
+  "push": 0.03,
+  "zooms": [
+   {
+    "start": 5.2,
+    "end": 7.85,
+    "scale": 1.12
+   },
+   {
+    "start": 11.0,
+    "end": 12.8,
+    "scale": 1.07
+   },
+   {
+    "start": 15.3,
+    "end": 17.0,
+    "scale": 1.12
+   },
+   {
+    "start": 23.0,
+    "end": 24.2,
+    "scale": 1.07
+   },
+   {
+    "start": 26.6,
+    "end": 30.0,
+    "scale": 1.08
+   }
+  ]
+ },
+ "theme": {
+  "vars": {
+   "--font-display": "'Inter','Mukta',sans-serif",
+   "--font-body": "'Inter','Mukta',sans-serif",
+   "--c-bg": "#0D0518",
+   "--c-accent": "#B78CFF",
+   "--c-accent2": "#6B3BFF",
+   "--cap-size": "58px",
+   "--cap-weight": "600",
+   "--c-card": "rgba(244,240,252,.9)",
+   "--c-card-fg": "#1B1530"
+  },
+  "fontsUrl": "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@500;600;800&family=Mukta:wght@500;700;800&family=Rozha+One&display=swap",
+  "cssFiles": [
+   "/home/user/mobile-video-edits/.claude/skills/claude-video-editing-skills/plugins/video-studio/skills/glass-ribbon/theme.css"
+  ],
+  "css": "\n.rr-cap .anim { font: 800 88px 'Inter','Mukta',sans-serif; color: #fff; letter-spacing: -.025em; line-height: 1.02; text-align: center;\n  text-shadow: 0 0 26px rgba(120,60,255,.75), 0 5px 0 rgba(30,8,70,.85), 0 10px 34px rgba(0,0,0,.7); }\n.rr-cap em { font-family: 'Instrument Serif','Rozha One',serif; font-style: italic; font-weight: 400; font-size: 1.22em; letter-spacing: 0;\n  color: #E9DCFF; text-shadow: 0 0 30px rgba(183,140,255,.95), 0 6px 30px rgba(0,0,0,.6); }\n.rr-hook .anim { font-size: 104px; }\n.rr-tint { background: linear-gradient(180deg, rgba(40,10,90,.38) 0%, rgba(13,5,24,0) 30%, rgba(13,5,24,0) 55%, rgba(40,10,100,.55) 100%); }\n.gr-note .anim { font-size: 40px; padding: 22px 30px 16px; }\n"
+ },
+ "words": [],
+ "clips": [],
+ "cutaways": [],
+ "elements": [
+  {
+   "type": "background",
+   "kind": "solid",
+   "layer": "front",
+   "className": "rr-tint",
+   "start": 0,
+   "end": 30,
+   "in": "none",
+   "decor": true
+  },
+  {
+   "type": "shape",
+   "kind": "bubbles",
+   "layer": "front",
+   "count": 7,
+   "className": "gr-orbs",
+   "x": 540.0,
+   "y": 960.0,
+   "w": 1080,
+   "h": 1920,
+   "speed": 0.2,
+   "start": 0,
+   "end": 30,
+   "in": "none",
+   "style": {
+    "opacity": 0.3
+   },
+   "decor": true
+  },
+  {
+   "type": "shape",
+   "kind": "ribbon",
+   "layer": "front",
+   "className": "gr-ribbon gr-ribbon-front",
+   "x": 540.0,
+   "y": 1728.0,
+   "w": 1620.0,
+   "h": 172.79999999999998,
+   "thickness": 46,
+   "color": "#E6D6FF",
+   "color2": "#7B3DF0",
+   "speed": 0.4,
+   "start": 0,
+   "end": 30,
+   "in": "fade",
+   "keys": {
+    "r": [
+     [
+      0,
+      -6
+     ]
+    ]
+   },
+   "decor": true
+  },
+  {
+   "type": "shape",
+   "kind": "ribbon",
+   "layer": "front",
+   "className": "gr-thread",
+   "x": 540.0,
+   "y": 1728.0,
+   "w": 1620.0,
+   "h": 172.79999999999998,
+   "thickness": 6,
+   "color": "#FFFFFF",
+   "color2": "#B98CFF",
+   "speed": 0.4,
+   "start": 0,
+   "end": 30,
+   "in": "fade",
+   "keys": {
+    "r": [
+     [
+      0,
+      -6
+     ]
+    ]
+   },
+   "decor": true
+  },
+  {
+   "type": "progress",
+   "position": "top",
+   "start": 0,
+   "end": 30,
+   "in": "none"
+  },
+  {
+   "type": "text",
+   "html": true,
+   "className": "rr-cap rr-hook",
+   "text": "This trip went <em>way</em> too hard",
+   "x": 540.0,
+   "y": 1344,
+   "w": 799,
+   "fit": true,
+   "wrap": true,
+   "start": 0.1,
+   "end": 2.35,
+   "in": {
+    "name": "maskUp",
+    "dur": 0.4
+   },
+   "out": "fade",
+   "outDur": 0.18
+  },
+  {
+   "type": "text",
+   "html": true,
+   "className": "rr-cap",
+   "text": "Night one: <em>the gorge</em>",
+   "x": 540.0,
+   "y": 1344,
+   "w": 799,
+   "fit": true,
+   "wrap": true,
+   "start": 2.45,
+   "end": 4.05,
+   "in": {
+    "name": "maskUp",
+    "dur": 0.4
+   },
+   "out": "fade",
+   "outDur": 0.18
+  },
+  {
+   "type": "text",
+   "html": true,
+   "className": "rr-cap",
+   "text": "light at the <em>end</em>",
+   "x": 540.0,
+   "y": 1344,
+   "w": 799,
+   "fit": true,
+   "wrap": true,
+   "start": 4.25,
+   "end": 7.75,
+   "in": {
+    "name": "maskUp",
+    "dur": 0.4
+   },
+   "out": "fade",
+   "outDur": 0.18
+  },
+  {
+   "type": "text",
+   "html": true,
+   "className": "rr-cap",
+   "text": "day two, <em>slow</em> mornings",
+   "x": 540.0,
+   "y": 1344,
+   "w": 799,
+   "fit": true,
+   "wrap": true,
+   "start": 7.85,
+   "end": 10.85,
+   "in": {
+    "name": "maskUp",
+    "dur": 0.4
+   },
+   "out": "fade",
+   "outDur": 0.18
+  },
+  {
+   "type": "text",
+   "html": true,
+   "className": "rr-cap",
+   "text": "the crew, <em>unbothered</em>",
+   "x": 540.0,
+   "y": 1344,
+   "w": 799,
+   "fit": true,
+   "wrap": true,
+   "start": 10.95,
+   "end": 12.95,
+   "in": {
+    "name": "maskUp",
+    "dur": 0.4
+   },
+   "out": "fade",
+   "outDur": 0.18
+  },
+  {
+   "type": "text",
+   "html": true,
+   "className": "rr-cap",
+   "text": "snack run <em>secured</em>",
+   "x": 540.0,
+   "y": 1344,
+   "w": 799,
+   "fit": true,
+   "wrap": true,
+   "start": 13.05,
+   "end": 14.45,
+   "in": {
+    "name": "maskUp",
+    "dur": 0.4
+   },
+   "out": "fade",
+   "outDur": 0.18
+  },
+  {
+   "type": "text",
+   "html": true,
+   "className": "rr-cap",
+   "text": "Shiva watching <em>over</em> us",
+   "x": 540.0,
+   "y": 1018,
+   "w": 799,
+   "fit": true,
+   "wrap": true,
+   "start": 14.55,
+   "end": 17.15,
+   "in": {
+    "name": "maskUp",
+    "dur": 0.4
+   },
+   "out": "fade",
+   "outDur": 0.18
+  },
+  {
+   "type": "text",
+   "html": true,
+   "className": "rr-cap",
+   "text": "views hit <em>different</em>",
+   "x": 540.0,
+   "y": 1344,
+   "w": 799,
+   "fit": true,
+   "wrap": true,
+   "start": 17.25,
+   "end": 19.65,
+   "in": {
+    "name": "maskUp",
+    "dur": 0.4
+   },
+   "out": "fade",
+   "outDur": 0.18
+  },
+  {
+   "type": "text",
+   "html": true,
+   "className": "rr-cap",
+   "text": "Coco Beach <em>detour</em>",
+   "x": 540.0,
+   "y": 1344,
+   "w": 799,
+   "fit": true,
+   "wrap": true,
+   "start": 19.75,
+   "end": 22.25,
+   "in": {
+    "name": "maskUp",
+    "dur": 0.4
+   },
+   "out": "fade",
+   "outDur": 0.18
+  },
+  {
+   "type": "text",
+   "html": true,
+   "className": "rr-cap",
+   "text": "fit check: <em>passed</em>",
+   "x": 540.0,
+   "y": 1344,
+   "w": 799,
+   "fit": true,
+   "wrap": true,
+   "start": 22.35,
+   "end": 24.35,
+   "in": {
+    "name": "maskUp",
+    "dur": 0.4
+   },
+   "out": "fade",
+   "outDur": 0.18
+  },
+  {
+   "type": "text",
+   "html": true,
+   "className": "rr-cap",
+   "text": "zero <em>sleep</em>",
+   "x": 540.0,
+   "y": 1344,
+   "w": 799,
+   "fit": true,
+   "wrap": true,
+   "start": 24.45,
+   "end": 25.45,
+   "in": {
+    "name": "maskUp",
+    "dur": 0.4
+   },
+   "out": "fade",
+   "outDur": 0.18
+  },
+  {
+   "type": "text",
+   "html": true,
+   "className": "rr-cap rr-hook",
+   "text": "same time <em>next year?</em>",
+   "x": 540.0,
+   "y": 1344,
+   "w": 799,
+   "fit": true,
+   "wrap": true,
+   "start": 25.6,
+   "end": 30.0,
+   "in": {
+    "name": "maskUp",
+    "dur": 0.4
+   },
+   "out": "fade",
+   "outDur": 0.18
+  },
+  {
+   "type": "text",
+   "html": true,
+   "className": "gr-note",
+   "text": "01 \u00b7 night<span class='gr-dots'>\u2026</span>",
+   "x": 324,
+   "y": 365,
+   "start": 2.45,
+   "end": 4.6,
+   "in": {
+    "name": "springPop",
+    "dur": 0.5
+   },
+   "out": "fade",
+   "keys": {
+    "r": [
+     [
+      0,
+      -3
+     ]
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "html": true,
+   "className": "gr-note",
+   "text": "02 \u00b7 day<span class='gr-dots'>\u2026</span>",
+   "x": 324,
+   "y": 365,
+   "start": 7.85,
+   "end": 10.2,
+   "in": {
+    "name": "springPop",
+    "dur": 0.5
+   },
+   "out": "fade",
+   "keys": {
+    "r": [
+     [
+      0,
+      -3
+     ]
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "html": true,
+   "className": "gr-note",
+   "text": "03 \u00b7 the boys<span class='gr-dots'>\u2026</span>",
+   "x": 324,
+   "y": 365,
+   "start": 25.6,
+   "end": 28.0,
+   "in": {
+    "name": "springPop",
+    "dur": 0.5
+   },
+   "out": "fade",
+   "keys": {
+    "r": [
+     [
+      0,
+      -3
+     ]
+    ]
+   }
+  },
+  {
+   "type": "text",
+   "className": "gr-tpill",
+   "text": "tag your trip crew",
+   "x": 540.0,
+   "y": 1536,
+   "start": 28.0,
+   "end": 30.0,
+   "in": "springPop"
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.05,
+   "kind": "impact",
+   "gain": 0.45
+  },
+  {
+   "t": 2.33,
+   "kind": "whoosh-short",
+   "gain": 0.22
+  },
+  {
+   "t": 4.03,
+   "kind": "whoosh-short",
+   "gain": 0.22
+  },
+  {
+   "t": 7.73,
+   "kind": "whoosh-short",
+   "gain": 0.22
+  },
+  {
+   "t": 10.83,
+   "kind": "whoosh-short",
+   "gain": 0.22
+  },
+  {
+   "t": 12.93,
+   "kind": "whoosh-short",
+   "gain": 0.22
+  },
+  {
+   "t": 14.43,
+   "kind": "whoosh-short",
+   "gain": 0.22
+  },
+  {
+   "t": 17.13,
+   "kind": "whoosh-short",
+   "gain": 0.22
+  },
+  {
+   "t": 19.63,
+   "kind": "whoosh-short",
+   "gain": 0.22
+  },
+  {
+   "t": 22.23,
+   "kind": "whoosh-short",
+   "gain": 0.22
+  },
+  {
+   "t": 24.33,
+   "kind": "whoosh-short",
+   "gain": 0.22
+  },
+  {
+   "t": 25.43,
+   "kind": "whoosh-short",
+   "gain": 0.22
+  },
+  {
+   "t": 25.55,
+   "kind": "impact",
+   "gain": 0.5
+  },
+  {
+   "t": 28.0,
+   "kind": "pop",
+   "gain": 0.3
+  }
+ ],
+ "music": null,
+ "finish": {
+  "grade": "none",
+  "grain": 3,
+  "vignette": true
+ },
+ "outputFile": "final.mp4",
+ "genre": "retention-reel",
+ "softCuts": [
+  {
+   "at": 2.45,
+   "dur": 0.34,
+   "sigma": 20
+  },
+  {
+   "at": 4.15,
+   "dur": 0.34,
+   "sigma": 20
+  },
+  {
+   "at": 7.85,
+   "dur": 0.34,
+   "sigma": 20
+  },
+  {
+   "at": 10.95,
+   "dur": 0.34,
+   "sigma": 20
+  },
+  {
+   "at": 13.05,
+   "dur": 0.34,
+   "sigma": 20
+  },
+  {
+   "at": 14.55,
+   "dur": 0.34,
+   "sigma": 20
+  },
+  {
+   "at": 17.25,
+   "dur": 0.34,
+   "sigma": 20
+  },
+  {
+   "at": 19.75,
+   "dur": 0.34,
+   "sigma": 20
+  },
+  {
+   "at": 22.35,
+   "dur": 0.34,
+   "sigma": 20
+  },
+  {
+   "at": 24.45,
+   "dur": 0.34,
+   "sigma": 20
+  },
+  {
+   "at": 25.55,
+   "dur": 0.34,
+   "sigma": 20
+  }
+ ],
+ "color": {
+  "look": "punchy",
+  "intensity": 0.6
+ }
+}

@@ -1,0 +1,3 @@
+[submodule ".claude/skills/claude-video-editing-skills"]
+	path = .claude/skills/claude-video-editing-skills
+	url = https://github.com/Viprasol-Tech/claude-video-editing-skills
